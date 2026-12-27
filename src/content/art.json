@@ -21,9 +21,10 @@
     },
     {
       "title": "Aesprite Animations",
-      "image": "/assets/uploads/sprite-trio.gif",
+      "image": "/assets/uploads/sprite-quad.gif",
       "year": 2025,
-      "blurb": "A few Effect animations i made for TrainToDie in Aesprite"
+      "blurb": "A few Effect animations i made for TrainToDie in Aesprite",
+      "videoFile": "/assets/uploads/sprite-quad.mp4"
     },
     {
       "title": "Peaks",
